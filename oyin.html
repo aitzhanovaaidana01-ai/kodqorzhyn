@@ -7,7 +7,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tinos:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap">
 <style>
 /* Layout: блок-пиксель ойын әлемі. Бір күңгірт ойын көрінісі (әдейі бір тақырып): тас панельдер, сатылы көлеңкелер, пиксель кейіпкерлер. */
 :root{
@@ -15,8 +15,8 @@
   --bg:#121419; --panel:#2a2d35; --panel-hi:#454954; --panel-lo:#17181d; --ink:#F4F1E8; --muted:#B5B9C6;
   --green:#5BAA32; --green-lo:#3A7A1C; --red:#E3263C; --red-lo:#9D1426; --blue:#2F6BFF; --blue-lo:#1A3FA8;
   --gold:#FFD23F; --cyan:#5EF0FF; --lava:#FF6A1F;
-  --f-display:"Unbounded","Golos Text",system-ui,sans-serif;
-  --f-body:"Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-display:"Times New Roman","Tinos",Times,serif;
+  --f-body:"Times New Roman","Tinos",Times,serif;
   --f-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
   --px:4px;
 }
@@ -301,6 +301,31 @@ footer b{color:var(--ink)}
   .map-biome{padding:16px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* ===== Times New Roman: қазақ әріптері (Қ, Ә, Ң, Ө, Ұ, І) бір шрифтпен шығады; өлшемдер оқуға ыңғайлы ірілеу ===== */
+body{font-size:18px}
+.pbtn{font-size:18px}.pbtn.sm{font-size:16.5px;padding:10px 12px}
+.brand{font-size:23px}
+.title-txt{letter-spacing:.01em}
+.hero-banner h1{font-size:clamp(40px,7.4vw,86px)}
+.hero-banner p{font-size:21px;font-weight:700;line-height:1.4}
+.h-sec h2{font-size:clamp(24px,3.2vw,33px)}
+.char h3{font-size:23px}.char p,.how .panel p,.biome-card p{font-size:17px;line-height:1.4}.char .role{font-size:13px;letter-spacing:.06em}
+.char.chosen::after{font-size:14px}
+.how .panel h3{font-size:20px}.biome-card h3{font-size:25px}.biome-card .tag,.map-head .tag{font-size:15px}
+.map-head h2{font-size:clamp(24px,3.4vw,35px)}.lvl-top h2{font-size:clamp(22px,3vw,30px)}
+.lv .n{font-size:clamp(18px,2.6vw,27px)}
+.fighter .name{font-size:15px}.dmg{font-size:32px}
+.bubble{font-size:17px;line-height:1.35}.qtxt{font-size:21px;line-height:1.35}.fb{font-size:17px;line-height:1.4}.story{font-size:17.5px;line-height:1.45}
+.ord-out:empty::before{font-size:16px}.board-legend{font-size:15px}
+.xp{min-width:230px}.xp .lbl{font-size:15px;gap:12px;white-space:nowrap}
+.hud-hero{flex:1 0 auto;flex-wrap:nowrap}.hud-nav{margin-left:auto}
+.hero-banner p{text-shadow:1px 1px 0 #000,0 0 7px rgba(0,0,0,.85),0 0 14px rgba(0,0,0,.5)}
+.pbtn{text-shadow:1px 1px 0 rgba(0,0,0,.6)}
+.biome-card p{text-shadow:1px 1px 0 #000,0 0 6px #000}
+.map-head h2,.biome-card h3,.hero-banner h1{text-shadow:-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000,2px 2px 0 #000,3px 3px 0 #000,0 0 10px rgba(0,0,0,.45)}
+footer{font-size:16px}
+@media (max-width:1140px){.hud-hero{order:9;flex:1 0 100%}.xp{max-width:340px}}
+@media (max-width:560px){.hud .wrap{gap:10px}.hud-hero{flex-wrap:wrap;gap:8px 14px}.xp{min-width:0;flex:1 0 calc(100% - 54px);max-width:none}.hud-nav{margin-left:0;gap:6px}.pbtn{font-size:17px}.pbtn.sm{font-size:15px;padding:10px 9px}.hero-banner p{font-size:19px}}
 </style>
 </head>
 <body>
