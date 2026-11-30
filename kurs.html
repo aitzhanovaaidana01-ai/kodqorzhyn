@@ -7,7 +7,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Golos+Text:wght@400;500;600;700&family=Tinos:wght@400;700&family=JetBrains+Mono:wght@400;600;700&display=swap">
 <style>
 /* Layout: терминал + жоба қоржыны. Тор қағаз фоны, қызыл/көк екі полюс, баспалдақпен көтерілетін 34 миссия. */
 :root{
@@ -230,7 +230,7 @@ section.sec:nth-of-type(even) .card{background:var(--bg)}
 .pipe:nth-child(odd) .ball{border-color:var(--red)}
 .pipe:hover .ball{transform:scale(1.12) rotate(-6deg)}
 .lab{display:grid;grid-template-columns:240px minmax(0,1fr);gap:20px;align-items:start}
-.lab-tabs{display:flex;flex-direction:column;gap:6px;position:sticky;top:84px}
+.lab-tabs{display:flex;flex-direction:column;gap:6px;position:sticky;top:124px}
 .lab-tab{all:unset;cursor:pointer;display:flex;gap:10px;align-items:center;padding:11px 12px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid transparent;transition:background .2s}
 .lab-tab .no{font:700 12px/1 var(--f-mono);width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:var(--surface-2);color:var(--blue);flex:none}
 .lab-tab:hover{background:var(--surface-2)}
@@ -417,7 +417,7 @@ section.sec:nth-of-type(even) .card{background:var(--bg)}
 @media (max-width:640px){.t-lbl{display:none}.who-chip{max-width:130px}.who .btn{padding:8px 10px}.ov-box{padding:22px 18px}}
 /* ===== practice / compiler ===== */
 .pr{display:grid;grid-template-columns:280px minmax(0,1fr);gap:20px;align-items:start}
-.pr-list{display:flex;flex-direction:column;gap:6px;position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto;padding-right:4px}
+.pr-list{display:flex;flex-direction:column;gap:6px;position:sticky;top:124px;max-height:calc(100vh - 140px);overflow:auto;padding-right:4px}
 .pr-lvl{font:700 11px/1 var(--f-body);letter-spacing:.14em;color:var(--muted);margin:10px 0 2px}
 .pr-item{all:unset;cursor:pointer;display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;border:1px solid transparent;font-size:14.5px;font-weight:600}
 .pr-item:hover{background:var(--surface-2)}
@@ -528,7 +528,7 @@ section.sec:nth-of-type(even) .card{background:var(--bg)}
 .chip:hover{border-color:var(--blue)}
 .chip:focus-visible{outline:3px solid var(--blue)}
 .chip[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
-.gen-res{position:sticky;top:84px;display:flex;flex-direction:column;gap:12px}
+.gen-res{position:sticky;top:124px;display:flex;flex-direction:column;gap:12px}
 .gen-out{padding:18px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:0 22px 44px -28px var(--shadow);display:flex;flex-direction:column;gap:10px}
 .part{padding:10px 12px 10px 14px;border-radius:10px;background:var(--bg);border-left:4px solid var(--blue);font-size:14.5px;line-height:1.55;animation:slide .35s}
 .part:nth-child(odd){border-left-color:var(--red)}
@@ -605,6 +605,26 @@ section.sec.kk-on{display:block;background:var(--bg)}
 .kk-tabs a:hover{border-color:var(--blue);color:var(--blue)}
 .kk-tabs a.on{background:var(--blue);border-color:var(--blue);color:#fff}
 .kk-pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:32px}
+/* ===== Times New Roman және екі қатарлы мәзір (барлық бөлім толық көрінеді) ===== */
+:root{--f-tnr:"Times New Roman","Tinos",Times,serif}
+html{scroll-padding-top:124px}
+.brand,.nav a,.who-chip,.who-chip small,.who .btn{font-family:var(--f-tnr)}
+.top .wrap{height:auto;flex-wrap:wrap;gap:4px 10px;padding-top:8px;padding-bottom:8px}
+.brand{font-size:27px;line-height:44px;letter-spacing:.01em;margin-right:auto}
+.who-chip{font-size:16px}.who-chip small{font-size:13.5px}.who .btn{font-size:16px}
+.nav{order:9;flex:1 0 100%;flex-wrap:wrap;gap:4px;overflow:visible}
+.nav a{flex:1 1 auto;text-align:center;font-size:16px;font-weight:700;letter-spacing:0;line-height:20px;padding:10px 8px}
+@media (max-width:950px){.nav{gap:2px}.nav a{font-size:13.5px;padding:10px 3px}}
+@media (max-width:760px){
+  .top{position:relative;top:0}
+  .who-chip{max-width:170px;font-size:14.5px}.who-chip small{font-size:12px}
+  html{scroll-padding-top:16px}
+  .nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .nav a{white-space:normal;font-size:14px;line-height:17px;padding:8px 4px;border-radius:12px;background:var(--surface-2);display:grid;place-items:center}
+  .nav a.on,.nav a[aria-current]{background:var(--blue)}
+}
+@media (max-width:420px){.nav{grid-template-columns:repeat(2,minmax(0,1fr))}.brand{font-size:23px}}
+
 </style>
 </head>
 <body>
