@@ -8,7 +8,7 @@
   --gold:#C98A00;
   --glow-r:rgba(220,35,64,.16); --glow-b:rgba(29,78,216,.16); --shadow:rgba(10,21,48,.12);
   --emo-shadow:rgba(10,21,48,.35);
-  --f-display:"Unbounded","Golos Text",system-ui,sans-serif;
+  --f-display:"KK Times","Tinos","Times New Roman",Times,serif;
   --f-body:"Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --f-mono:"JetBrains Mono",ui-monospace,"Cascadia Code",Consolas,monospace;
   --grad-rb:linear-gradient(90deg,var(--red),var(--blue));
@@ -344,6 +344,9 @@ footer b{color:var(--ink)}
   .sec-h{grid-template-columns:minmax(0,1fr)}.sec-h p{grid-column:1}
   .brand{font-size:15px}
 }
+/* ===== Тақырыптар: Times New Roman (қазақ әріптерімен бірге), ені тар болғандықтан 118% ірілетілген ===== */
+@font-face{font-family:"KK Times";font-weight:100 900;src:local("Times New Roman Bold"),local("TimesNewRomanPS-BoldMT");size-adjust:118%}
+
 /* ===== Times New Roman және екі қатарлы мәзір (барлық бөлім толық көрінеді) ===== */
 :root{--f-tnr:"Times New Roman","Tinos",Times,serif}
 html{scroll-padding-top:124px}
@@ -363,3 +366,4 @@ html{scroll-padding-top:124px}
   .nav a.on,.nav a[aria-current]{background:var(--blue)}
 }
 @media (max-width:420px){.nav{grid-template-columns:repeat(2,minmax(0,1fr))}.brand{font-size:23px}}
+@media (max-width:420px){.m-card h3{overflow-wrap:anywhere}}
